@@ -1,24 +1,29 @@
-# 🎬 Yash Editz SFX Pack — 650 Free Premium Sound Effects
+# 🎬 Yash Editz SFX Pack — 1000 Free Premium Sound Effects
 
-**650 royalty-free sound effects for video editors, Reels, Shorts, TikTok and YouTube.**
+**1000 royalty-free sound effects for video editors, Reels, Shorts, TikTok and YouTube.**
 Every sound in this pack was procedurally synthesized from scratch — no copyrighted samples, no ripped packs. Use them anywhere, including monetized and commercial videos.
 
 ## 📦 What's inside
 
 | Category | Sounds | Use for |
 |---|---|---|
-| `whoosh` | 80 | Fast cuts, text pop-ins, camera moves |
-| `pop-click-ui` | 80 | Captions, UI, buttons, list reveals |
-| `impact` | 70 | Hits, drops, dramatic moments |
-| `riser` | 60 | Build-ups before a reveal or drop |
-| `transition` | 60 | Scene changes, reverse cymbals, sweeps |
-| `meme-trending` | 60 | Booms, boings, stings, scratch, slide whistle |
+| `whoosh` | 100 | Fast cuts, text pop-ins, camera moves |
+| `pop-click-ui` | 90 | Captions, UI, buttons, list reveals |
+| `impact` | 90 | Hits, drops, dramatic moments |
+| `riser` | 70 | Build-ups before a reveal or drop |
+| `transition` | 70 | Scene changes, reverse cymbals, sweeps |
+| `meme-trending` | 70 | Booms, boings, stings, scratch, slide whistle |
 | `swipe` | 50 | Slides, cards, before/after |
 | `bass-boom` | 50 | Bass drops, logo reveals |
 | `glitch` | 50 | Tech edits, error/glitch transitions |
-| `cinematic` | 50 | Braams, trailer hits, drone swells |
+| `cinematic` | 60 | Braams, trailer hits, drone swells |
 | `notification` | 40 | Dings, alerts, message sounds |
-| **Total** | **650** | |
+| `cartoon` | 60 | Slide whistles, boings, springs, wobbles |
+| `game` | 60 | Coins, power-ups, lasers, jumps, arps |
+| `horror` | 50 | Drones, screeches, heartbeats, whispers |
+| `sci-fi` | 50 | Lasers, charges, alien warbles, engine hums |
+| `ambience` | 40 | Wind, rain, birds, ocean, room tone |
+| **Total** | **1000** | |
 
 ## 🎧 Specs
 
