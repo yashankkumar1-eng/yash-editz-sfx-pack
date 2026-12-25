@@ -1,7 +1,19 @@
+![Yash Editz SFX Pack — 1000 Free Premium Sound Effects](banner.png)
+
 # 🎬 Yash Editz SFX Pack — 1000 Free Premium Sound Effects
 
 **1000 royalty-free sound effects for video editors, Reels, Shorts, TikTok and YouTube.**
 Every sound in this pack was procedurally synthesized from scratch — no copyrighted samples, no ripped packs. Use them anywhere, including monetized and commercial videos.
+
+## 🎧 Listen to the demo
+
+40-second preview with sounds from every category — riser + impact, whoosh, pops, bass boom, cinematic, meme, cartoon, game, glitch and more:
+
+**[▶ Play demo.mp3](demo.mp3)**
+
+## ⬇️ Download
+
+**[Download all 1000 sounds (ZIP)](https://github.com/yashankkumar1-eng/yash-editz-sfx-pack/releases/download/v1.0/yash-editz-sfx-pack-v1.0.zip)** — one click, no git needed.
 
 ## 📦 What's inside
 
